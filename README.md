@@ -1,65 +1,55 @@
+# 👩🏻‍💻 AI & Data Science Student | AI Engineer Intern
 
-<h1 align="center">🤖 AI Developer</h1>
-<h1 align="center">Hi 👋, I'm Shivangi Bamola</h1>
-<h3 align="center">🚀 AI-DS Student | AI & Tech Enthusiast</h3>
+### Hi, I'm Shivangi 
 
----
+A curious mind interested in Artificial Intelligence, Machine Learning, and building technology that solves real-world problems. I enjoy exploring ideas, collaborating on projects, and turning concepts into working solutions.
 
-## 👩‍💻 About Me
-- 🎓 3rd Year AI & Data Science Student
-- 🤖 Passionate about Artificial Intelligence & Real-world Applications
-- 💡 Interested in AI, Automation & Intelligent Systems
-- 🛠️ Building AI-powered and Automation Projects
-- 📚 Currently Learning: AI, RAG & System Design
-- 🎯 Goal: Become an AI Developer
+## ✦ About Me
 
----
+- 🎓 B.Tech student in Artificial Intelligence & Data Science.
+- 💼 AI Engineer Intern at **C&S Electric Private Limited (A Siemens Company)**.
+- 🚀 Have collaborated on multiple projects, with **DataForge AI** being one I'm particularly proud of.
+- 📚 Interested in AI/ML research and practical applications of intelligent systems.
 
-## 🚀 Skills & Tools
-- 💻 Languages: Python, C++, Java (Basic)
-- 🧠 AI/ML: Beginner (Learning Phase)
-- 🌐 Web: HTML, CSS, Streamlit
-- ⚙️ Tools: Git, GitHub, VS Code
+## ✦ Skills & Tools
 
----
+**Programming Languages:** Python, C++, JavaScript, HTML, CSS
 
-## 📌 Projects
-- 🤖 **Jarvis Voice Assistant**
-- 💬 **WhatsApp Web Automation Bot**
-- 🚨 **Emergency System**
-- 🔐 **Password Strength Checker**
+**AI & Data:** Machine Learning, Pandas, NumPy, Data Analytics
 
----
+**Development:** React, FastAPI, TypeScript, Tailwind CSS
 
-## 📊 GitHub Stats
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=shivangibamola-jpg&show_icons=true&theme=tokyonight" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=shivangibamola-jpg&theme=tokyonight" />
-</p>
+**Tools:** Git, GitHub, VS Code
 
----
+## ✦ Featured Projects
 
-## 🌱 Currently Learning
-- 🤖 Artificial Intelligence
-- 📚 Retrieval-Augmented Generation (RAG)
-- 🏗️ System Design
+### DataForge AI
+AI-powered Business Data Intelligence and Anomaly Detection Platform designed to analyse business datasets, identify irregularities, and generate actionable insights.
 
----
+### Other Collaborative Projects
+Contributed to multiple technical projects involving AI, data processing, analytics, and application development.
 
-## 🎯 2026 Goals
-- 🚀 Build AI-powered real-world projects
-- 💼 Secure an AI Internship
-- 🌍 Contribute to Open Source
-- 📈 Strengthen DSA & System Design Skills
+## ✦ Research & Publications
+
+**Artificial Intelligence Approaches for Deepfake Detection in Digital Media**
+
+Exploring the application of artificial intelligence and machine learning techniques in digital media analysis and deepfake detection.
+For Review (https://ijcrt.org/viewpaperforall.php?paper=IJCRT2605432)
+
+## ✦ Currently Learning
+
+- Advanced Python and SQL
+- Machine Learning & Deep Learning
+- Data Structures and Algorithms
+- Data Engineering and Analytics
+
+## ✦ Let's Connect
+
+📧 **Email:** [shivangibamola@gmail.com](mailto:shivangibamola@gmail.com)
 
 ---
 
-## 🌐 Connect with Me
-- 📧 **Email:** shivangibamola@gmail.com
-
----
-
-⭐ *"Learning, Building, and Innovating with AI — One Project at a Time."*
+*Behind every successfully compiled code, there's a frustrated programmer.*
 
 <!--
 **shivangibamola-jpg/shivangibamola-jpg** is a ✨ special ✨ repository because its `README.md` appears on your GitHub profile.
