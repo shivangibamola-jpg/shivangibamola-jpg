@@ -22,11 +22,18 @@ Hey there! I'm **Shivangi Bamola**.
 
 A curious mind fascinated by **Artificial Intelligence, Machine Learning, and building technology that solves real-world problems.** I enjoy exploring ideas, collaborating on projects, and turning concepts into working solutions.
 
-- 🎓 B.Tech student in **Artificial Intelligence & Data Science**.
-- 💼 AI Engineer Intern at **C&S Electric Private Limited (A Siemens Company)**.
-- 🚀 Have collaborated on multiple projects, with **DataForge AI** being one I'm particularly proud of.
-- 📚 Interested in AI/ML research, intelligent systems, and practical applications of emerging technologies.
-- 💡 Always curious to learn, experiment, and build something meaningful.
+🎓 B.Tech student in Artificial Intelligence & Data Science.
+
+💼 AI Engineer Intern at C&S Electric Private Limited (A Siemens Company).
+
+🚀 Building DataForge AI, a universal business data intelligence and anomaly detection platform.
+
+🚑 Developing a Smart Ambulance Dispatch System, integrating intelligent ambulance allocation, real-time GPS tracking, route optimization, and hospital coordination to support faster emergency response.
+
+📚 Interested in AI/ML research, intelligent systems, and practical applications of emerging technologies.
+
+💡 Always curious to learn, experiment, and build something meaningful.
+
 
 <br clear="right"/>
 
