@@ -1,24 +1,26 @@
 # 👩🏻‍💻 AI & Data Science Student | 🤖 AI Engineer Intern
 
-\<div align="center">
+<div align="center">
 
-\<img src="[https://readme-typing-svg.demolab.com?font=Georgia&size=23&duration=3000&pause=900&color=E88BAA&center=true&vCenter=true&width=650&lines=Hey+there%2C+I](https://readme-typing-svg.demolab.com?font=Georgia\&size=23\&duration=3000\&pause=900\&color=E88BAA\&center=true\&vCenter=true\&width=650\&lines=Hey+there%2C+I)'m+Shivangi!+%F0%9F%8C%B7;AI+%26+Data+Science+Enthusiast+%F0%9F%A7%A0;Building+Ideas+Into+Reality+%F0%9F%9A%80;Always+Learning%2C+Always+Creating+%E2%9C%A8" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=2500&pause=700&color=F48FB1&center=true&vCenter=true&width=650&lines=Hey%2C+I'm+Shivangi!+%F0%9F%8C%B7;AI+%26+Data+Science+Enthusiast+%F0%9F%A7%A0;Building+AI-Powered+Projects+%F0%9F%9A%80;Turning+Coffee+Into+Code+%E2%98%95" />
 
-\<img src="[https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif](https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif)" width="260" alt="Girl coding animation" />
+<br/>
 
-*Curious mind. Creative thinker. Occasional bug creator.* 💗
+<img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="300" />
 
-\</div>
+**Curious mind • Creative thinker • Occasional bug creator** 💗
 
-### 🌷 Hi, I'm Shivangi!
-
-A curious mind fascinated by **Artificial Intelligence, Machine Learning, and building technology that solves real-world problems.** I enjoy exploring ideas, collaborating on projects, and turning concepts into working solutions.
+</div>
 
 ---
 
-## ✦ 🌸 About Me
+## 🌸 About Me
 
-\<img align="right" src="[https://media.giphy.com/media/13HgwGsXF0aiGY/giphy.gif](https://media.giphy.com/media/13HgwGsXF0aiGY/giphy.gif)" width="170" alt="Dancing pixel character" />
+<img align="right" width="180" src="https://media.giphy.com/media/13HgwGsXF0aiGY/giphy.gif" />
+
+Hey there! I'm **Shivangi Bamola**.
+
+A curious mind fascinated by **Artificial Intelligence, Machine Learning, and building technology that solves real-world problems.** I enjoy exploring ideas, collaborating on projects, and turning concepts into working solutions.
 
 - 🎓 B.Tech student in **Artificial Intelligence & Data Science**.
 - 💼 AI Engineer Intern at **C&S Electric Private Limited (A Siemens Company)**.
@@ -26,41 +28,40 @@ A curious mind fascinated by **Artificial Intelligence, Machine Learning, and bu
 - 📚 Interested in AI/ML research, intelligent systems, and practical applications of emerging technologies.
 - 💡 Always curious to learn, experiment, and build something meaningful.
 
-\<br clear="right"/>
+<br clear="right"/>
 
-## ✦ 🛠️ Skills & Tools
+## 🛠️ Skills & Tools
 
-### 💻 Programming Languages
+**💻 Programming Languages**
 
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 
+**🧠 AI & Data**
 
+![Machine Learning](https://img.shields.io/badge/Machine_Learning-FF6F61?style=for-the-badge)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
 
-\
+**🌐 Development**
 
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
 
-### 🧠 AI & Data
+**⚙️ Tools & Platforms**
 
-
-
-\
-
-
-### 🌐 Development
-
-
-
-\
-
-
-### ⚙️ Tools & Platforms
-
-
-\
-
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 
 ---
 
-## ✦ 🚀 Featured Projects
+## 🚀 Featured Projects
 
 ### 📊 DataForge AI
 
@@ -76,7 +77,7 @@ Contributed to multiple technical projects involving AI, data processing, analyt
 
 ---
 
-## ✦ 📚 Research & Publications
+## 📚 Research & Publications
 
 ### 🧬 Artificial Intelligence Approaches for Deepfake Detection in Digital Media
 
@@ -88,7 +89,7 @@ Exploring the application of artificial intelligence and machine learning techni
 
 ---
 
-## ✦ 🌱 Currently Learning
+## 🌱 Currently Learning
 
 - 🐍 Advanced Python and SQL
 - 🧠 Machine Learning & Deep Learning
@@ -97,24 +98,30 @@ Exploring the application of artificial intelligence and machine learning techni
 
 ---
 
-## ✦ 💌 Let's Connect
+## 💌 Let's Connect
 
-\<div align="center">
+<div align="center">
 
-\<a href="mailto\:shivangibamola\@gmail.com"> \<img src="[https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" /> \</a> \<a href="[https://www.linkedin.com/](https://www.linkedin.com/)"> \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" /> \</a> \<a href="[https://github.com/](https://github.com/)"> \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" /> \</a>
+<a href="mailto:shivangibamola@gmail.com">
+<img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+<a href="https://www.linkedin.com/">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
 
-\</div>
+</div>
 
 ---
 
-## 🌷 A Little Programmer Philosophy
+## 🌷 A Little Note From My Terminal
 
-\<div align="center">
+<div align="center">
 
-\<img src="[https://media.giphy.com/media/LmNwrBhejkK9EFP504/giphy.gif](https://media.giphy.com/media/LmNwrBhejkK9EFP504/giphy.gif)" width="180" alt="Cute coding animation" />
+<img src="https://media.giphy.com/media/LmNwrBhejkK9EFP504/giphy.gif" width="200" />
 
 *Behind every successfully compiled code, there's a frustrated programmer.* 💻☕
 
-**Thanks for stopping by! Stay curious and keep building.** ✨
 
-\</div>
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=F4A6C1&height=120&section=footer" width="100%"/>
