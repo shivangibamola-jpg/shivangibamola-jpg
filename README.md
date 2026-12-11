@@ -34,7 +34,6 @@ A curious mind fascinated by **Artificial Intelligence, Machine Learning, and bu
 
 💡 Always curious to learn, experiment, and build something meaningful.
 
-
 <br clear="right"/>
 
 ## 🛠️ Skills & Tools
